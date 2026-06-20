@@ -1,0 +1,18 @@
+﻿# MyEclipse / Eclipse
+.settings/
+.classpath
+.project
+*.class
+WebRoot/WEB-INF/classes/
+
+# IDE
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project-specific
+*.zip
